@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fr-BE">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Galerie — Nouvel’Hair</title>
+  <meta name="description" content="Galerie Nouvel’Hair — photos du salon et réalisations." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+  <img src="assets/img/logo-nouvelhair.png"
+       alt="Nouvel’Hair - Salon de coiffure"
+       class="logo" />
+</a>
+
+
+      <button class="btn" data-menu-btn aria-expanded="false" aria-label="Ouvrir le menu"
+        style="display:none">
+  Menu
+</button>
+
+<div class="navlinks" data-menu-links data-open="false">
+  <a data-nav href="index.html">Accueil</a>
+  <a data-nav href="tarifs.html">Tarifs</a>
+  <a data-nav href="galerie.html">Galerie</a>
+  <a data-nav href="produits.html">Produits</a>
+  <a data-nav href="contact.html">Contact</a>
+  <a data-nav href="apropos.html">À propos</a>
+
+  <a class="btn primary"
+     href="https://www.planity.com/fr-BE/nouvelhair-6120-ham-sur-heure-nalinnes"
+     target="_blank" rel="noopener">
+    Prendre rendez-vous
+  </a>
+</div>
+
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <section class="hero">
+      <span class="badge">Photos & réalisations</span>
+      <h1>Galerie</h1>
+      <p>
+        Ici, vous trouverez prochainement des photos du salon et des réalisations
+        (coupe, couleur, avant/après, coiffures événement…).
+      </p>
+      <div class="hero-actions">
+        <a class="btn primary"
+           href="https://www.planity.com/fr-BE/nouvelhair-6120-ham-sur-heure-nalinnes"
+           target="_blank" rel="noopener">Prendre rendez-vous</a>
+        <a class="btn" href="contact.html">Nous contacter</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card col-12">
+        <h3>Galerie en cours de préparation</h3>
+        <p>
+          Nous ajoutons les photos au fur et à mesure.
+          Revenez bientôt 😊
+        </p>
+        <p style="color:var(--muted);margin-top:10px">
+          (Cette page sera reliée au mini back-office : ajout/suppression de photos en 1 clic.)
+        </p>
+      </div>
+
+      <div class="card col-4">
+        <h3>Salon</h3>
+        <p>Ambiance, intérieur, détails du salon.</p>
+      </div>
+
+      <div class="card col-4">
+        <h3>Coupe</h3>
+        <p>Coupe femme, homme, enfant.</p>
+      </div>
+
+      <div class="card col-4">
+        <h3>Couleur</h3>
+        <p>Mèches, coloration, avant/après.</p>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="col-6">
+        <strong>Nouvel’Hair</strong><br/>
+        <small>2 rue Saint Pierre, 6120 Ham-sur-Heure</small><br/>
+        <small>071 21 41 24 — 0478 92 56 21</small>
+      </div>
+      <div class="col-6" style="display:flex;gap:10px;justify-content:flex-end;align-items:center;flex-wrap:wrap">
+        <a class="btn" href="contact.html">Contact</a>
+        <a class="btn primary"
+           href="https://www.planity.com/fr-BE/nouvelhair-6120-ham-sur-heure-nalinnes"
+           target="_blank" rel="noopener">
+          Prendre rendez-vous
+        </a>
+      </div>
+      <div class="col-12">
+        <small>© <span id="year"></span> Nouvel’Hair — Tous droits réservés.</small>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

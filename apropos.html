@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="fr-BE">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>À propos — Nouvel’Hair</title>
+  <meta name="description" content="À propos du salon Nouvel’Hair à Ham-sur-Heure : expertise coupe, coloration, et accompagnement personnalisé." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+  <img src="assets/img/logo-nouvelhair.png"
+       alt="Nouvel’Hair - Salon de coiffure"
+       class="logo" />
+</a>
+
+
+      <button class="btn" data-menu-btn aria-expanded="false" aria-label="Ouvrir le menu"
+        style="display:none">
+  Menu
+</button>
+
+<div class="navlinks" data-menu-links data-open="false">
+  <a data-nav href="index.html">Accueil</a>
+  <a data-nav href="tarifs.html">Tarifs</a>
+  <a data-nav href="galerie.html">Galerie</a>
+  <a data-nav href="produits.html">Produits</a>
+  <a data-nav href="contact.html">Contact</a>
+  <a data-nav href="apropos.html">À propos</a>
+
+  <a class="btn primary"
+     href="https://www.planity.com/fr-BE/nouvelhair-6120-ham-sur-heure-nalinnes"
+     target="_blank" rel="noopener">
+    Prendre rendez-vous
+  </a>
+</div>
+
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <section class="hero">
+      <span class="badge">Nouvel’Hair</span>
+      <h1>À propos du salon</h1>
+      <p>
+        Vous rêvez d’un joli éclaircissement, d’un balayage subtil, d’une coupe qui vous met en valeur ?
+        Chez Nouvel’Hair, l’objectif est simple : <strong>sublimer votre chevelure</strong> avec un résultat
+        adapté à votre style et à votre quotidien.
+      </p>
+      <div class="hero-actions">
+        <a class="btn primary"
+           href="https://www.planity.com/fr-BE/nouvelhair-6120-ham-sur-heure-nalinnes"
+           target="_blank" rel="noopener">Prendre rendez-vous</a>
+        <a class="btn" href="contact.html">Accès & contact</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card col-12">
+        <h3>Isabelle — Nouvel’Hair à Ham-sur-Heure-Nalinnes</h3>
+        <p style="color:var(--muted)">
+          Votre coiffeuse excelle dans les colorations, en se formant régulièrement aux techniques actuelles
+          pour colorer, éclaircir, nuancer et faire briller les chevelures.
+        </p>
+        <p style="color:var(--muted)">
+          Côté coupe, le travail est précis : que vous veniez pour une frange rideau ou une coupe plus élaborée,
+          vous êtes guidé(e) vers un style tendance ou plus classique selon vos envies.
+        </p>
+      </div>
+
+      <div class="card col-6">
+        <h3>Coloration & éclaircissement</h3>
+        <p>Balayage, mèches, nuances… un diagnostic est réalisé pour obtenir un rendu harmonieux.</p>
+      </div>
+
+      <div class="card col-6">
+        <h3>Coupe & styling</h3>
+        <p>Conseils sur la forme, le volume, et une routine simple à reproduire à la maison.</p>
+      </div>
+
+      <div class="card col-12">
+        <h3>Produits utilisés</h3>
+        <p>
+          Pour la coloration et le soin, le salon travaille avec <strong>Kevin Murphy</strong>.
+          Les ingrédients sont issus de sources renouvelables et durables et les gammes sont cruelty-free.
+        </p>
+      </div>
+
+      <div class="card col-12">
+        <h3>Spécialités</h3>
+        <ul class="list">
+          <li>Lissages & soins capillaires (Ybera) — sur devis</li>
+          <li>Coiffure événement (chignons, mariage) — sur devis</li>
+          <li>Cure anti-chute — sur devis</li>
+          <li><em>Repousse des cheveux</em> — (à compléter dès que tu m’envoies les détails)</li>
+        </ul>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="col-6">
+        <strong>Nouvel’Hair</strong><br/>
+        <small>2 rue Saint Pierre, 6120 Ham-sur-Heure</small><br/>
+        <small>071 21 41 24 — 0478 92 56 21</small>
+      </div>
+      <div class="col-6" style="display:flex;gap:10px;justify-content:flex-end;align-items:center;flex-wrap:wrap">
+        <a class="btn" href="contact.html">Contact</a>
+        <a class="btn primary"
+           href="https://www.planity.com/fr-BE/nouvelhair-6120-ham-sur-heure-nalinnes"
+           target="_blank" rel="noopener">
+          Prendre rendez-vous
+        </a>
+      </div>
+      <div class="col-12">
+        <small>© <span id="year"></span> Nouvel’Hair — Tous droits réservés.</small>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
